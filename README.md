@@ -26,7 +26,7 @@ The assistant searches the library, offers at most one fitting method, and opens
 
 ## Data
 
-- The search text goes to `open.aisystant.com` and from there to OpenAI (to find a method) or OpenRouter (to find authors' texts). Do not put names, private details, or secrets into it.
+- The search text goes to `open.aisystant.com` and from there to OpenAI (to find a method) or OpenRouter (to find authors' texts). The database of authors' texts is hosted by Neon, which also processes the search text when those texts are searched. Do not put names, private details, or secrets into it.
 - At the end of a guided method the assistant tells you what will be saved. Say "do not save", or do not answer, and it does not save the outcome.
 - The record of an opened method holds the method and its version, the day, and the type of client (ChatGPT, Claude, or other). The outcome record holds your two answers, what got in the way, and the assistant's own assessment of the result.
 - After about one opening in five the assistant may give you a one-time link to `open.aisystant.com/verify`, where you can answer the same two questions yourself. You can ignore it.
