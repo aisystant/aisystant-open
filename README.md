@@ -2,6 +2,12 @@
 
 Aisystant Open is a library of methods for working through a difficulty: a hard choice, a conflict between two options, or a situation where you feel stuck. This plugin connects your AI assistant to the library and adds one skill that tells it when and how to look for a method. No Aisystant account is needed.
 
+## Install
+
+Kimi Code: run `/plugins install https://github.com/aisystant/aisystant-open`, confirm the installation, then start a new session with `/new`.
+
+Other apps: see [aisystant.com/connect](https://aisystant.com/connect).
+
 ## What you can ask
 
 - "Use Aisystant Open to find a method for this: I keep postponing an important task and do not understand why."
