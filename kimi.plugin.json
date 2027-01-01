@@ -1,0 +1,30 @@
+{
+  "name": "aisystant-open",
+  "version": "1.0.0",
+  "description": "Find a method for a hard choice or a stuck situation and be guided through it step by step.",
+  "author": {
+    "name": "Aisystant, Corp.",
+    "url": "https://aisystant.com"
+  },
+  "homepage": "https://aisystant.com/connect",
+  "license": "MIT",
+  "keywords": [
+    "methods",
+    "decision-making",
+    "problem-solving",
+    "productivity",
+    "systems-thinking"
+  ],
+  "interface": {
+    "displayName": "Aisystant Open",
+    "shortDescription": "Find a method for your situation and follow it step by step",
+    "developerName": "Aisystant, Corp.",
+    "websiteURL": "https://aisystant.com/connect"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "aisystant-open": {
+      "url": "https://open.aisystant.com/mcp"
+    }
+  }
+}
