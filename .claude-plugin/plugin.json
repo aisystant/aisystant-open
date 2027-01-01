@@ -1,6 +1,6 @@
 {
   "name": "aisystant-open",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a method for a hard choice or a stuck situation and be guided through it step by step.",
   "author": {
     "name": "Aisystant, Corp.",
@@ -17,7 +17,7 @@
     "systems-thinking"
   ],
   "displayName": "Aisystant Open",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://aisystant.com/connect",
   "supportUrl": "https://aisystant.com/support",
   "privacyPolicyUrl": "https://aisystant.com/privacy",
