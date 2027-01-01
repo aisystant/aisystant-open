@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aisystant-open": {
+      "type": "http",
+      "url": "https://open.aisystant.com/mcp"
+    }
+  }
+}
